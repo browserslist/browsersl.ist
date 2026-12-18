@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/nodejs:26.14.0
+FROM registry.access.redhat.com/hi/nodejs:26.15.1
 
 LABEL org.opencontainers.image.source=https://github.com/browserslist/browsersl.ist
 LABEL org.opencontainers.image.description="Browserslist REPL"

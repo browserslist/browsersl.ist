@@ -18,8 +18,8 @@
     "@logux/oxc-configs": "^1.2.0",
     "@logux/stylelint-config": "^3.0.1",
     "nano-staged": "^1.0.2",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "oxlint-tsgolint": "^7.0.2009",
     "simple-git-hooks": "^2.14.0",
     "stylelint": "^18.2.0",
@@ -29,8 +29,8 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.14.0"
+      "version": "26.15.1"
     }
   },
-  "packageManager": "pnpm@12.27.0"
+  "packageManager": "pnpm@12.30.1"
 }

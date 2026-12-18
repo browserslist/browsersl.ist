@@ -1,10 +1,26 @@
-import Plausible from 'plausible-tracker'
+const ENDPOINT = 'https://lens.hplush.dev/api/event'
 
-let { trackEvent, trackPageview } = Plausible({
-  apiHost: 'https://lens.hplush.dev',
-  domain: 'browsersl.ist'
-})
+function isLocal() {
+  return (
+    /^localhost$|^127(\.\d+){0,2}\.\d+$|^\[::1?]$/.test(location.hostname) ||
+    location.protocol === 'file:'
+  )
+}
 
-trackPageview()
+export function trackEvent(name, options = {}) {
+  if (isLocal()) return
+  fetch(ENDPOINT, {
+    body: JSON.stringify({
+      d: 'browsersl.ist',
+      n: name,
+      p: options.props,
+      r: document.referrer || null,
+      u: location.href
+    }),
+    headers: { 'Content-Type': 'text/plain' },
+    keepalive: true,
+    method: 'POST'
+  }).catch(() => {})
+}
 
-export { trackEvent }
+trackEvent('pageview')
