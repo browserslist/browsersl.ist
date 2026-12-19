@@ -911,8 +911,8 @@ packages:
     resolution: {integrity: sha512-GAwkz0AihzY5bkwIY5QDR+LvsRQgB/B+1foMPvi0FZPMl5fjD7ICiznUiBdLYMH1QYe6vqu4gWYytZOccLouFw==}
     engines: {node: '>= 10.0.0'}
 
-  baseline-browser-mapping@2.11.44:
-    resolution: {integrity: sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==}
+  baseline-browser-mapping@2.11.45:
+    resolution: {integrity: sha512-jGxu1T0sEMbUclTZUWjvzFS07g157xXDJsNtift5Tj/j1anqGYRDV9YriaNBWImKyzOMvKS4VLP7azfl4D4gWQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -1894,7 +1894,7 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.20
 
-  baseline-browser-mapping@2.11.44: {}
+  baseline-browser-mapping@2.11.45: {}
 
   boolbase@1.0.0: {}
 
@@ -1905,7 +1905,7 @@ snapshots:
 
   browserslist@4.29.6:
     dependencies:
-      baseline-browser-mapping: 2.11.44
+      baseline-browser-mapping: 2.11.45
       caniuse-lite: 1.0.30001835
       electron-to-chromium: 1.5.511
       node-releases: 2.0.69
